@@ -4,6 +4,8 @@ Open SomaFM from Home, Playback, or the Scripts menu. The picker loads the
 current SomaFM lineup each time it opens. When you choose a channel, it resolves
 SomaFM's published MP3 playlist and plays the resulting stream in MPD.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ## Setup
 
 GitHub Actions builds the bridge image on every push to `main` and
